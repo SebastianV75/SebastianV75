@@ -17,9 +17,8 @@ Sixth-semester Computer Systems Engineering student at TecNM Chihuahua II, focus
 | [EcoTienda](https://gestion.ecotienda.mx) | Operations platform live for a real client: quotations, technical visits, documents | Next.js, Supabase, PostgreSQL |
 | [hushnote](https://github.com/SebastianV75/hushnote) | Local-first meeting recorder, transcriber and summarizer for Linux | Rust, whisper, Ollama |
 | [Unraw](https://github.com/SebastianV75/unraw) | AI turns raw notes into tasks, ideas and knowledge notes | Next.js, Supabase |
-| [Compuerta](https://github.com/SebastianV75/simulador-circuitos) | Desktop circuit simulator with an Arduino UNO emulator | Tauri, Rust, avr8js |
 
 ### Toolbox
 
 TypeScript · JavaScript · Rust · SQL · Java · Python
-Next.js · React · Node.js · Express · PostgreSQL · Supabase · Prisma · Tailwind · Docker · Git · Tauri
+Next.js · React · Node.js · Express · PostgreSQL · Supabase · Prisma · Tailwind · Docker · Git
