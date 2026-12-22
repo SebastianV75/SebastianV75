@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="The hills of Chihuahua under the moon above Sebastián Valenzuela">
+  <rect x="0.5" y="0.5" width="899" height="219" rx="8" fill="#0B0D0B" stroke="#3A4238" stroke-width="1"/>
+
+  <!-- Stars (ASCII/pixel inspired) -->
+  <g fill="#E6EADF" opacity="0.85">
+    <rect x="92" y="34" width="2" height="2"/>
+    <rect x="174" y="58" width="2" height="2"/>
+    <rect x="248" y="26" width="3" height="3"/>
+    <rect x="336" y="48" width="2" height="2"/>
+    <rect x="568" y="32" width="2" height="2"/>
+    <rect x="646" y="56" width="3" height="3"/>
+    <rect x="738" y="28" width="2" height="2"/>
+    <rect x="812" y="62" width="2" height="2"/>
+  </g>
+  <g fill="#98A293" opacity="0.6">
+    <rect x="132" y="74" width="2" height="2"/>
+    <rect x="210" y="42" width="2" height="2"/>
+    <rect x="298" y="72" width="2" height="2"/>
+    <rect x="386" y="30" width="2" height="2"/>
+    <rect x="512" y="54" width="2" height="2"/>
+    <rect x="608" y="44" width="2" height="2"/>
+    <rect x="692" y="70" width="2" height="2"/>
+    <rect x="780" y="44" width="2" height="2"/>
+    <rect x="844" y="34" width="2" height="2"/>
+    <rect x="58" y="64" width="2" height="2"/>
+  </g>
+  <!-- Subtle violet star / planet dot -->
+  <rect x="622" y="28" width="3" height="3" fill="#B48CF2"/>
+
+  <!-- Centered moon disc (pixel/editorial nod to sebasval.dev) -->
+  <circle cx="450" cy="64" r="24" fill="#E6EADF" opacity="0.92"/>
+  <circle cx="460" cy="58" r="20" fill="#0B0D0B"/>
+
+  <!-- Hills of Chihuahua -->
+  <path d="M1 152 L70 132 L145 144 L230 116 L310 136 L390 124 L455 138 L545 112 L630 134 L710 118 L795 140 L899 128 L899 212 Q899 219 891 219 L9 219 Q1 219 1 212 Z" fill="#141813"/>
+  <path d="M1 168 L110 148 L215 162 L320 140 L435 158 L525 142 L645 160 L755 138 L850 156 L899 148 L899 212 Q899 219 891 219 L9 219 Q1 219 1 212 Z" fill="#0F120E" stroke="#3A4238" stroke-width="1"/>
+
+  <!-- Horizon rule -->
+  <line x1="40" y1="154" x2="860" y2="154" stroke="#3A4238" stroke-width="0.5" opacity="0.35"/>
+
+  <!-- Typography -->
+  <text x="48" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700" letter-spacing="1" fill="#E6EADF">Sebastián Valenzuela</text>
+  <text x="48" y="203" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#98A293">I like making things someone uses the next day.</text>
+
+  <text x="852" y="182" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#98A293">chihuahua, mx</text>
+  <text x="852" y="203" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#B48CF2">sebasval.dev</text>
+</svg>
