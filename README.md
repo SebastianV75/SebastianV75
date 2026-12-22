@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://sebasval.dev">
-    <img src="./banner.svg?v=2" alt="The hills of Chihuahua under the moon above Sebastián Valenzuela" width="100%" />
+    <img src="./banner-ascii.svg" alt="The hills of Chihuahua under the moon above Sebastián Valenzuela" width="100%" />
   </a>
 </p>
 
